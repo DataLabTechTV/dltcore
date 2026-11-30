@@ -6,4 +6,4 @@ require {
     class sock_file write;
 }
 
-allow sshd_session_t virt_var_run_t:sock_file write;
+allow sshd_session_t virt_var_run_t:sock_file *;
