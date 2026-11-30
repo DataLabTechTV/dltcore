@@ -2,8 +2,11 @@ module sshd_libvirt 1.0;
 
 require {
     type sshd_session_t;
+    type virtproxyd_t;
     type virt_var_run_t;
+
     class sock_file write;
+    class unix_stream_socket connectto;
 }
 
 allow sshd_session_t virt_var_run_t:sock_file write;
