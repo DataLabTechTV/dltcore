@@ -1,0 +1,9 @@
+module sshd_libvirt 1.0;
+
+require {
+    type sshd_session_t;
+    type virt_var_run_t;
+    class sock_file write;
+}
+
+allow sshd_session_t virt_var_run_t:sock_file write;
