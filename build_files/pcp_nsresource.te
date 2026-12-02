@@ -1,0 +1,14 @@
+module pcp_nsresource 1.0;
+
+require {
+    type pcp_pmie_t;
+    type pcp_pmlogger_t;
+    type pcp_pmcd_t;
+    type systemd_nsresourced_runtime_t;
+
+    class sock_file read;
+}
+
+allow pcp_pmie_t systemd_nsresourced_runtime_t:sock_file read;
+allow pcp_pmlogger_t systemd_nsresourced_runtime_t:sock_file read;
+allow pcp_pmcd_t systemd_nsresourced_runtime_t:sock_file read;
