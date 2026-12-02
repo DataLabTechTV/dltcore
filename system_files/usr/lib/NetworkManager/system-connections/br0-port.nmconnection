@@ -1,0 +1,9 @@
+[connection]
+id=br0-port
+type=ethernet
+master=br0
+slave-type=bridge
+autoconnect=true
+
+[ethernet]
+match-device=type:ethernet
