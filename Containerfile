@@ -8,7 +8,7 @@ RUN microdnf install -y checkpolicy policycoreutils && \
 
 WORKDIR /src
 
-COPY build_files/sshd_libvirt.te .
+COPY build_files/*.te .
 
 RUN checkmodule -M -m -o sshd_libvirt.mod sshd_libvirt.te && \
     semodule_package -o sshd_libvirt.pp -m sshd_libvirt.mod
