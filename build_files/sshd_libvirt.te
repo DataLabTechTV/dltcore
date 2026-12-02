@@ -4,6 +4,7 @@ require {
     type sshd_session_t;
     type virtproxyd_t;
     type virt_var_run_t;
+    type virtd_t;
 
     class sock_file write;
     class unix_stream_socket connectto;
