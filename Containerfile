@@ -16,6 +16,7 @@ RUN checkmodule -M -m -o sshd_libvirt.mod sshd_libvirt.te && \
 RUN checkmodule -M -m -o pcp_nsresource.mod pcp_nsresource.te && \
     semodule_package -o pcp_nsresource.pp -m pcp_nsresource.mod
 
+
 FROM scratch AS ctx
 
 COPY build_files /
