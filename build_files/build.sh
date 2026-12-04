@@ -7,7 +7,8 @@ rm -fv /usr/share/polkit-1/rules.d/org.45drives.*
 
 cp -avf "/ctx/system_files"/. /
 
-find /usr/lib/NetworkManager/system-connections/ -type f -name '*.nmconnection' -exec chmod 0600 {} +
+find /usr/lib/NetworkManager/system-connections/ \
+    -type f -name '*.nmconnection' -exec chmod 0600 {} +
 
 sed -i 's/^resp\.enabled *=.*/resp.enabled = true/' /etc/pcp/pmproxy/pmproxy.conf
 
