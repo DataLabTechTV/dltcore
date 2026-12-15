@@ -784,7 +784,7 @@
                         "name": "P0DF20B310D989E84"
                       },
                       "spec": {
-                        "expr": "libvirt.domstats.block.rd.bytes",
+                        "expr": "libvirt.domstats.block.all.rd.bytes",
                         "format": "time_series",
                         "options": {
                           "rateConversion": true,
@@ -807,7 +807,7 @@
                         "name": "P0DF20B310D989E84"
                       },
                       "spec": {
-                        "expr": "libvirt.domstats.block.wr.bytes",
+                        "expr": "libvirt.domstats.block.all.wr.bytes",
                         "format": "time_series",
                         "options": {
                           "rateConversion": true,
